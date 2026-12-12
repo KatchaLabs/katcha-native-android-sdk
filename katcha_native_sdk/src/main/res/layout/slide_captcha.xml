@@ -1,0 +1,67 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:visibility="gone"
+    android:id="@+id/captchaBox"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_gravity="center">
+
+    <TextView
+        android:id="@+id/captchaMessage"
+        android:text="با کشیدن فلش پازل رو درست کن"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/header_message_color"
+        android:textSize="17sp"
+        android:layout_gravity="center_horizontal"
+        android:paddingBottom="12dp"/>
+
+    <FrameLayout
+        android:layoutDirection="ltr"
+        android:id="@+id/imagesContainer"
+        android:layout_gravity="center_horizontal"
+        android:layout_width="299dp"
+        android:layout_height="184dp">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/puzzleBgImage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:shapeAppearanceOverlay="@style/ImageViewRoundedCorner"
+            android:scaleType="fitXY" />
+
+        <co.katcha.katcha_native_sdk.components.ShadowPuzzleImageView
+            android:id="@+id/puzzlePieceImage"
+            android:layout_width="57.5dp"
+            android:layout_height="57.5dp"
+            android:scaleType="fitStart"
+            android:layout_marginTop="0dp"
+            android:layout_marginLeft="0dp" />
+
+        <TextView
+            android:visibility="gone"
+            android:id="@+id/slideMessage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#000000"
+            android:textSize="17sp"
+            android:background="#C52B56"
+            android:layout_gravity="bottom"
+            android:paddingTop="3dp"
+            android:paddingBottom="3dp"
+            android:paddingLeft="8dp"
+            android:paddingRight="8dp" />
+    </FrameLayout>
+
+    <co.katcha.katcha_native_sdk.components.PuzzleSlider
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:id="@+id/puzzleSlider"
+        android:layout_width="325dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"/>
+
+</LinearLayout>

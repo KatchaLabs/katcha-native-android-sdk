@@ -1,0 +1,18 @@
+<resources>
+    <!-- Text -->
+    <color name="header_message_color">#7A7AFF</color>
+    <color name="edit_text_color">#E6E6F0</color>
+    <color name="hint_color">#8E8EB3</color>
+    <color name="footer_content_color">#9A9BB8</color>
+
+    <!-- Backgrounds -->
+    <color name="main_container_bg">#171730</color>
+    <color name="edit_text_background">#2A2A55</color>
+    <color name="edit_text_border_default">#1E1E2E</color>
+    <color name="icon_bg">#1E1E2E</color>
+
+    <!-- Accent / Brand -->
+    <color name="edit_text_border_focused">#978FF2</color>
+    <color name="main_button_color">#978FF2</color>
+    <color name="katcha_logo_color">#948CED</color>
+</resources>
