@@ -2,13 +2,13 @@ package co.katcha.katcha_native_sdk.models.requests
 
 import co.katcha.katcha_native_sdk.remote.KatchaAPI
 
-open class BaseRequest(arcApi: KatchaAPI){
+open class BaseRequest(katchaApi: KatchaAPI){
     public lateinit var site_key: String
     public lateinit var domain: String
 
     init {
-        site_key = arcApi.siteKey
-        domain = arcApi.domain
+        site_key = katchaApi.siteKey
+        domain = katchaApi.domain
     }
 
     companion object {
@@ -19,6 +19,6 @@ open class BaseRequest(arcApi: KatchaAPI){
 }
 
 open class BaseAnswerRequest(
-    arcApi: KatchaAPI,
+    katchaApi: KatchaAPI,
     val challenge_id: String
-) : BaseRequest(arcApi)
+) : BaseRequest(katchaApi)

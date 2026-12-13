@@ -43,9 +43,9 @@ abstract class ChallengeContainerView @JvmOverloads constructor(
         activeCaptcha = soundCaptchaView
     }
 
-    fun initCaptcha(arcAPI: KatchaAPI, outCallback: CaptchaCallback){
-        imageCaptchaView.initCaptcha(arcAPI, outCallback)
-        soundCaptchaView.initCaptcha(arcAPI, outCallback)
+    fun initCaptcha(katchaApi: KatchaAPI, outCallback: CaptchaCallback){
+        imageCaptchaView.initCaptcha(katchaApi, outCallback)
+        soundCaptchaView.initCaptcha(katchaApi, outCallback)
 
         imageCaptchaView.setToggleListener {
             loadVoiceCaptcha()

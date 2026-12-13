@@ -52,10 +52,10 @@ class CaptchaActivity : AppCompatActivity() {
             toggleTheme()
         }
 
-        val questArcApi = KatchaAPI("YOUR_SITE_KEY", "localhost", "https://native.katcha.invalid/api/")
-        val puzzleArcApi = KatchaAPI("YOUR_SITE_KEY", "localhost", "https://native.katcha.invalid/api/")
+        val questKatchaApi = KatchaAPI("YOUR_SITE_KEY", "localhost", "https://native.katcha.invalid/api/")
+        val puzzleKatchaApi = KatchaAPI("YOUR_SITE_KEY", "localhost", "https://native.katcha.invalid/api/")
 
-        mainQuestContainer.initCaptcha(questArcApi, object : CaptchaCallback {
+        mainQuestContainer.initCaptcha(questKatchaApi, object : CaptchaCallback {
             override fun onCorrectAnswer(token: String) {
                 showStatus(mainQuestStatus, "Token: $token")
             }
@@ -71,7 +71,7 @@ class CaptchaActivity : AppCompatActivity() {
             }
         })
 
-        altQuestContainer.initCaptcha(questArcApi, object : CaptchaCallback {
+        altQuestContainer.initCaptcha(questKatchaApi, object : CaptchaCallback {
             override fun onCorrectAnswer(token: String) {
                 showStatus(altQuestStatus, "Token: $token")
             }
@@ -87,7 +87,7 @@ class CaptchaActivity : AppCompatActivity() {
             }
         })
 
-        puzzleContainer.initCaptcha(puzzleArcApi, object : CaptchaCallback {
+        puzzleContainer.initCaptcha(puzzleKatchaApi, object : CaptchaCallback {
             override fun onCorrectAnswer(token: String) {
                 showStatus(puzzleStatus, "Token: $token")
             }

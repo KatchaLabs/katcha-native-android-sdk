@@ -4,19 +4,19 @@ import java.security.MessageDigest
 import co.katcha.katcha_native_sdk.remote.KatchaAPI
 
 class ClassicAnswerRequest(
-    arcApi: KatchaAPI,
+    katchaApi: KatchaAPI,
     challenge_id: String,
     val  fp: String,
     val answers: ClassicAnswersValue,
     val  time_between_selections: List<Int>,
-) : BaseAnswerRequest(arcApi, challenge_id){
+) : BaseAnswerRequest(katchaApi, challenge_id){
     data class ClassicAnswersValue (
         val a: String,
         val m: List<Boolean>
     )
 
     companion object {
-        fun getInstance(arcApi: KatchaAPI, challengeId: String,
+        fun getInstance(katchaApi: KatchaAPI, challengeId: String,
                         imagesStatus: List<Boolean>, tbSelections: List<Int>) : ClassicAnswerRequest {
             val rawSequenceBuilder = StringBuilder()
             imagesStatus.forEach {
@@ -30,7 +30,7 @@ class ClassicAnswerRequest(
             val digest = md.digest(sdBytes)
             val statusHash = digest.joinToString("") { "%02x".format(it) }
 
-            return ClassicAnswerRequest(arcApi, challengeId, "testfp",
+            return ClassicAnswerRequest(katchaApi, challengeId, "testfp",
                 ClassicAnswersValue(statusHash, imagesStatus), tbSelections)
         }
     }

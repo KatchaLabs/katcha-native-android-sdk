@@ -31,7 +31,7 @@
                 android:layout_gravity="center">
 
                 <ImageView
-                    android:id="@+id/arcLogo"
+                    android:id="@+id/katchaLogo"
                     android:layout_width="80dp"
                     android:layout_height="wrap_content"
                     android:layout_gravity="center"
@@ -85,7 +85,7 @@
                     android:src="@drawable/ic_shield" />
 
                 <TextView
-                    android:id="@+id/txvArcLicense"
+                    android:id="@+id/txvKatchaLicense"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="قدرت گرفته از کچا"

@@ -49,7 +49,7 @@ abstract class CaptchaView @JvmOverloads constructor(
     protected val captchaContainer: LinearLayout
     protected val loadingContainer: LinearLayout
     protected val footerBox: RelativeLayout
-    protected val txvArcLicense: TextView
+    protected val txvKatchaLicense: TextView
     protected val refreshButton: ImageButton
     protected val toggleButton: ImageButton
     protected val infoButton: ImageButton
@@ -62,7 +62,7 @@ abstract class CaptchaView @JvmOverloads constructor(
         captchaContainer = binding.captchaContainer
         loadingContainer = binding.loadingContainer
         footerBox = binding.footer
-        txvArcLicense = binding.txvArcLicense
+        txvKatchaLicense = binding.txvKatchaLicense
         refreshButton = binding.refreshButton
         toggleButton = binding.toggleButton
         infoButton = binding.infoButton
@@ -71,7 +71,7 @@ abstract class CaptchaView @JvmOverloads constructor(
             loadCaptcha()
         })
 
-        txvArcLicense.setTypeface(getDefaultTypeface())
+        txvKatchaLicense.setTypeface(getDefaultTypeface())
 
         infoButton.setOnClickListener {
             val inflater = LayoutInflater.from(context)
@@ -139,8 +139,8 @@ abstract class CaptchaView @JvmOverloads constructor(
     abstract fun reset()
     abstract fun applyDefaultFont(typeface: Typeface)
 
-    fun initCaptcha(arcAPI: KatchaAPI, outCallback: CaptchaCallback){
-        this.katchaApi = arcAPI
+    fun initCaptcha(katchaApi: KatchaAPI, outCallback: CaptchaCallback){
+        this.katchaApi = katchaApi
         this.outerCallback = outCallback
         applyDefaultFont(getDefaultTypeface())
     }

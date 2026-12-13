@@ -58,10 +58,10 @@ class CallbacksActivity : AppCompatActivity() {
             startActivity(Intent(this, CaptchaActivity::class.java))
         }
 
-        val puzzleArcApi = KatchaAPI("YOUR_SITE_KEY", "localhost", "https://native.katcha.invalid/api/")
-        val questArcApi = KatchaAPI("YOUR_SITE_KEY", "localhost", "https://native.katcha.invalid/api/")
+        val puzzleKatchaApi = KatchaAPI("YOUR_SITE_KEY", "localhost", "https://native.katcha.invalid/api/")
+        val questKatchaApi = KatchaAPI("YOUR_SITE_KEY", "localhost", "https://native.katcha.invalid/api/")
 
-        mainQuestContainer.initCaptcha(puzzleArcApi, object : CaptchaCallback {
+        mainQuestContainer.initCaptcha(puzzleKatchaApi, object : CaptchaCallback {
             override fun onCorrectAnswer(token: String) {
                 showStatus(mainQuestStatus, "Token: $token")
                 addLog(mainQuestLogs, "onCorrectAnswer",System.currentTimeMillis(), token)

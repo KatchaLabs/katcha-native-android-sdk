@@ -58,9 +58,9 @@ The following snippet code will ask the user to complete a Question challenge.
 ### Kotlin
 
 ```kotlin
-val questArcApi = KatchaAPI("<YOUR_SITE_KEY>", "<YOUR_DOMAIN>", "<KATCHA_NATIVE_API_BASE_URL>")
+val questKatchaApi = KatchaAPI("<YOUR_SITE_KEY>", "<YOUR_DOMAIN>", "<KATCHA_NATIVE_API_BASE_URL>")
 
-mainQuestContainer.initCaptcha(questArcApi, object : CaptchaCallback {
+mainQuestContainer.initCaptcha(questKatchaApi, object : CaptchaCallback {
     override fun onCorrectAnswer(token: String) {
         Log.d("Puzzle Token", token)
     }
@@ -99,9 +99,9 @@ The following snippet code will ask the user to complete a Puzzle challenge.
 ### Kotlin
 
 ```kotlin
-val puzzleArcApi = KatchaAPI("<YOUR_SITE_KEY>", "<YOUR_DOMAIN>", "<KATCHA_NATIVE_API_BASE_URL>")
+val puzzleKatchaApi = KatchaAPI("<YOUR_SITE_KEY>", "<YOUR_DOMAIN>", "<KATCHA_NATIVE_API_BASE_URL>")
 
-puzzleContainer.initCaptcha(puzzleArcApi, object : CaptchaCallback {
+puzzleContainer.initCaptcha(puzzleKatchaApi, object : CaptchaCallback {
     override fun onCorrectAnswer(token: String) {
         Log.d("Puzzle Token", token)
     }
