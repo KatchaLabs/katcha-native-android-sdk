@@ -1,4 +1,4 @@
-package ir.sbpro.katchafast
+package eu.katcha.demo
 
 import android.content.Intent
 import android.os.Bundle
@@ -10,7 +10,7 @@ import androidx.navigation.ui.navigateUp
 import androidx.navigation.ui.setupActionBarWithNavController
 import android.view.Menu
 import android.view.MenuItem
-import ir.sbpro.katchafast.databinding.ActivityMainBinding
+import eu.katcha.demo.databinding.ActivityMainBinding
 
 class MainActivity : AppCompatActivity() {
 

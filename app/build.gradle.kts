@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "ir.sbpro.katchafast"
+    namespace = "eu.katcha.demo"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "ir.sbpro.katchafast"
+        applicationId = "eu.katcha.demo"
         minSdk = 21
         targetSdk = 35
         versionCode = 13

@@ -1,4 +1,4 @@
-package ir.sbpro.katchafast
+package eu.katcha.demo
 
 import org.junit.Test
 

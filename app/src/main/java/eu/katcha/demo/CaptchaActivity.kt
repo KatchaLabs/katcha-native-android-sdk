@@ -1,4 +1,4 @@
-package ir.sbpro.katchafast
+package eu.katcha.demo
 
 import android.os.Bundle
 import android.util.Log
@@ -10,7 +10,7 @@ import co.katcha.katcha_native_sdk.containers.QuestionContainerView
 import co.katcha.katcha_native_sdk.containers.PuzzleContainerView
 import co.katcha.katcha_native_sdk.models.CaptchaCallback
 import co.katcha.katcha_native_sdk.models.CaptchaState
-import ir.sbpro.katchafast.databinding.ActivityCaptchaBinding
+import eu.katcha.demo.databinding.ActivityCaptchaBinding
 import co.katcha.katcha_native_sdk.remote.KatchaAPI
 import androidx.core.content.edit
 import co.katcha.katcha_native_sdk.models.KatchaError

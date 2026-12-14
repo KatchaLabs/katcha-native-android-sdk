@@ -1,4 +1,4 @@
-package ir.sbpro.katchafast
+package eu.katcha.demo
 
 import android.content.Intent
 import android.os.Bundle
@@ -13,7 +13,7 @@ import co.katcha.katcha_native_sdk.models.CaptchaCallback
 import co.katcha.katcha_native_sdk.models.CaptchaState
 import co.katcha.katcha_native_sdk.remote.KatchaAPI
 import com.google.android.material.floatingactionbutton.FloatingActionButton
-import ir.sbpro.katchafast.databinding.ActivityCallbacksBinding
+import eu.katcha.demo.databinding.ActivityCallbacksBinding
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
